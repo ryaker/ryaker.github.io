@@ -1005,6 +1005,7 @@
       }
     </style>
     <link rel="stylesheet" href="assets/field-notes.css" />
+    <link rel="stylesheet" href="assets/career-trace.css" />
   </head>
   <body>
     <a class="skip-link" href="#work">Skip to selected work</a>
@@ -1022,27 +1023,43 @@
     </nav>
 
     <main id="top">
-      <section class="field-hero" aria-labelledby="name">
-        <div class="container field-hero-grid">
-          <div>
-            <p class="field-label"><span>01</span> Engineering leadership</p>
-            <h1 id="name">Richard<br />Yaker<span>.</span></h1>
-            <p class="field-deck">I build systems that hold up in production.</p>
-            <p class="field-intro">I started with UNIX in 1990. At Netscape I helped developers get their code working in a new browser; at Herbalife I built the team that kept a global commerce platform running. I’m now building <a href="https://tengolife.com/" target="_blank" rel="noopener">Tengo</a> and BlockCopy, and writing open-source tools for AI agents.</p>
-            <div class="hero-cta">
-              <a class="btn btn-primary" href="#work">See selected work</a>
-              <a class="btn btn-quiet" href="#archive">Explore the archive</a>
+      <section class="trace-hero" aria-labelledby="name">
+        <div class="container">
+          <div class="trace-intro">
+            <div>
+              <h1 id="name">Richard Yaker</h1>
+              <p class="trace-lead">I used to dial in to Amdahl from three miles away.</p>
+            </div>
+            <div class="trace-about">
+              <p>That computer had been in my dorm at Columbia. At Herbalife I built the DevOps and SRE team that supported a global commerce platform. I still write code. Lately that's meant building tools for AI agents.</p>
+              <div class="trace-quick"><a href="#work">Selected work <span aria-hidden="true">↓</span></a><a href="#contact">Contact</a></div>
             </div>
           </div>
-          <div class="field-object">
-            <img src="assets/headshot.webp" width="640" height="800" alt="Richard Yaker" fetchpriority="high" />
-            <figure class="field-terminal">
-              <figcaption>01 / CALIFORNIA UUCP MAP / 1990</figcaption>
-              <pre>skinny → amdahl
-#C  Rich Yaker
-#S  AT&amp;T 3B2 300</pre>
-              <a href="https://groups.google.com/g/comp.mail.maps/c/-izRdNGaczc#:~:text=%23C%20Rich%20Yaker">See the Sep. 27 entry <span aria-hidden="true">↗︎</span></a>
-            </figure>
+
+          <div class="trace-instrument" id="connections">
+            <div class="trace-top">
+              <h2>Pick a connection</h2>
+              <p>Five points in the work, starting in 1990.</p>
+            </div>
+            <div class="trace-board" aria-label="Career connections">
+              <svg class="trace-wire" viewBox="0 0 1000 186" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 132 H75 Q85 132 85 122 V60 Q85 50 95 50 H280 Q290 50 290 60 V116 Q290 126 300 126 H502 Q512 126 512 116 V76 Q512 66 522 66 H722 Q732 66 732 76 V126 Q732 136 742 136 H897 Q907 136 907 126 V52 Q907 42 917 42 H1000"/>
+                <path class="trace-ghost" d="M0 144 H70 M95 38 H280 M300 138 H502 M522 54 H722 M742 148 H891 M922 30 H1000"/>
+              </svg>
+              <ol class="trace-stops">
+                <li style="--x:8.5%;--y:70.9%"><a href="#amdahl" class="trace-stop" data-trace="amdahl" aria-current="true"><i></i><span><time>1990</time><strong>Amdahl</strong></span></a></li>
+                <li style="--x:29%;--y:26.9%"><a href="#rockweb" class="trace-stop" data-trace="rockweb"><i></i><span><time>1995</time><strong>RockWeb</strong></span></a></li>
+                <li style="--x:51.2%;--y:67.7%"><a href="#netscape" class="trace-stop" data-trace="netscape"><i></i><span><time>1996</time><strong>Netscape</strong></span></a></li>
+                <li style="--x:73.2%;--y:35.5%"><a href="#herbalife" class="trace-stop" data-trace="herbalife"><i></i><span><time>2016</time><strong>Herbalife</strong></span></a></li>
+                <li style="--x:90.7%;--y:22.6%"><a href="#oss" class="trace-stop" data-trace="oss"><i></i><span><time>Now</time><strong>Open source</strong></span></a></li>
+              </ol>
+            </div>
+            <div class="trace-output" aria-live="polite">
+              <div class="trace-specimen"><p id="trace-object">California UUCP map, Sep. 27, 1990</p><pre id="trace-excerpt">#C  Rich Yaker
+#S  AT&amp;T 3B2 300
+skinny amdahl(DIRECT)</pre></div>
+              <div class="trace-reading"><h3 id="trace-title">Three miles by modem</h3><p id="trace-note">I was responsible for porting UUCP at Amdahl. I became its administrator, so when I wanted to work from home, I used what I'd been working on.</p><a id="trace-link" href="https://groups.google.com/g/comp.mail.maps/c/-izRdNGaczc#:~:text=%23C%20Rich%20Yaker">Read the original UUCP entry</a></div>
+            </div>
           </div>
         </div>
       </section>
@@ -1050,9 +1067,9 @@
       <section class="field-demo" id="demo" aria-labelledby="demo-title">
         <div class="container demo-grid">
           <div>
-            <p class="field-label"><span>02</span> Workbench</p>
-            <h2 id="demo-title">Pass a job to an agent</h2>
-            <p>I work with MCP servers for <a href="https://github.com/ryaker/nanobanana-mcp-server">Nano Banana</a> and GPT Image. This little replay shows how I’d split up an image job: choose the tool, hand off the work, then review the result.</p>
+
+            <h2 id="demo-title">What happens when the image is missing?</h2>
+            <p>I work with MCP servers for <a href="https://github.com/ryaker/nanobanana-mcp-server">Nano Banana</a> and GPT Image. This is how I split up the work. Try the case with no attachment. The worker stops before it calls a model.</p>
             <p class="demo-note">Browser simulation. No model calls, uploads, or credits.</p>
           </div>
           <div class="demo-board">
@@ -1081,15 +1098,15 @@
       <section class="section section-alt" id="work">
         <div class="container">
           <div class="section-header reveal">
-            <p class="field-label"><span>03</span> Selected work</p>
-            <h2 class="title-1">What I’ve built</h2>
+            <p class="section-name">Selected work</p>
+            <h2 class="title-1">What I've built</h2>
             <p>
-              A few things I shipped and what happened after they went live.
+              What I built and what happened after it went live.
             </p>
           </div>
 
           <div class="work-grid reveal reveal-stagger">
-            <article class="card work-card wide" style="--i: 0">
+            <article class="card work-card wide" id="herbalife" style="--i: 0">
               <div class="wide-inner">
                 <div>
                   <p class="caption">2016 – 2023 · Herbalife Nutrition</p>
@@ -1120,7 +1137,7 @@
               <h3 class="headline">Tengo</h3>
               <p class="role">Wealth-management platform, New York</p>
               <p class="desc">
-                I’m building the platform behind an insurance service: one place for clients, producers, and carrier partners to get a life insurance policy placed and manage it afterward. I work alongside a CEO from Apple Retail and a COO from FIS.
+                I'm building the platform behind an insurance service: one place for clients, producers, and carrier partners to get a life insurance policy placed and manage it afterward. I work alongside a CEO from Apple Retail and a COO from FIS.
               </p>
               <p class="result">
                 <a href="https://tengolife.com/" target="_blank" rel="noopener" class="link-arrow">tengolife.com</a>
@@ -1136,10 +1153,10 @@
               <h3 class="headline">BlockCopy</h3>
               <p class="role">Rebuilding DittoTrade for real-time copy trading</p>
               <p class="desc">
-              I’m working with original founders Joe and Avi Fox to bring forward the technology and trading experience from DittoTrade, which operated from 2009 to 2015.
+              I'm working with original founders Joe and Avi Fox to bring forward the technology and trading experience from DittoTrade, which operated from 2009 to 2015.
               </p>
               <p class="desc">
-              The design puts followers in the lead trader’s block so they share the fill price. A follower can detach mid-fill and the block resizes. We’re starting with equities and options; other asset classes are on the roadmap.
+              The design puts followers in the lead trader’s block so they share the fill price. A follower can detach mid-fill and the block resizes. We're starting with equities and options; other asset classes are on the roadmap.
               </p>
               <p class="desc">
                 As Co-Founder & CTO, I rebuilt the platform from its original Java 
@@ -1520,26 +1537,26 @@
 
       <section class="section section-alt" id="philosophy">
         <div class="container">
-          <p class="field-label"><span>04</span> Working notes</p>
-          <h2 class="title-1">How I’ve led teams</h2>
+
+          <h2 class="title-1">How I've led teams</h2>
           <div class="field-notes">
             <article><h3>Give teams something they can own</h3><p>At Herbalife I split platform work across five teams. Each had an area to own, including observability and Kubernetes. That gave the rest of engineering a named team to work with when something needed to change.</p></article>
-            <article><h3>Let a small team ship the whole thing</h3><p>On iChange, my team owned the work across coaching features, a PHP-to-Ruby rewrite, and native iOS and Android apps. That meant we could carry a change through from the server to the phone.</p></article>
-            <article><h3>Let customers adopt one piece at a time</h3><p>Joe Neulight and I designed Withoutabox so a festival could use as much of the submission system as it needed. Organizers didn’t have to replace their whole process to start taking entries online.</p></article>
+            <article><h3>Let a small team ship the whole thing</h3><p>At Herbalife I led the iChange rewrite from PHP/Symfony to Ruby/Sinatra services, with MongoDB and Neo4j. I also oversaw the native iOS and Android apps. Weight Loss Challenge was a separate Rails app.</p></article>
+            <article><h3>Let customers adopt one piece at a time</h3><p>Joe Neulight and I designed Withoutabox so a festival could start with the parts of the submission system it needed. A filmmaker could fill out one form and use it for more than one festival.</p></article>
           </div>
         </div>
       </section>
 
       <section class="section field-archive" id="archive">
         <div class="container">
-          <p class="field-label"><span>05</span> Field notes / 1990 to now</p>
+
           <h2 class="title-1">Career archive</h2>
-          <p class="archive-intro">I remember how these projects started. Here’s what’s still on the record.</p>
+          <p class="archive-intro">I remember how these projects started. Here's what's still on the record.</p>
           <div class="archive-list">
-            <article id="amdahl"><p class="field-label">001 / 1990</p><h3>Three miles by modem</h3><p>I bought a desktop computer from work while I was at Bell Labs. It sat in my Columbia dorm and then in my Sunnyvale apartment, about three miles from Amdahl. I was responsible for porting UUCP and became its administrator. Some afternoons I went home and used the thing myself. It was slow.</p><a href="https://groups.google.com/g/comp.mail.maps/c/-izRdNGaczc#:~:text=%23C%20Rich%20Yaker">California UUCP map, Sep. 27, 1990 entry</a></article>
-            <article id="rockweb"><p class="field-label">002 / 1995–97</p><h3>Before the Web Had a Playbook</h3><p>Music fans were already trading tapes and finding each other on mailing lists. RockNet and RockWeb let us give them a home on the web. One Zero tour post still reads like a list of things you could do on the site: listen to clips, browse set lists, and find other tape traders.</p><a href="https://archive.org/details/pc-computing-magazine-v8i5/page/n175/mode/1up">May 1995 PC/Computing</a> · <a href="https://kitchencloset.com/realstuff/ncsa/whats_new-archive/1996/whats-new-9601.html#:~:text=THE%20GILA%20MONSTERS">1996 Mosaic listing</a> · <a href="https://groups.google.com/g/rec.music.misc/c/tZZqtaxegYw">1997 Zero post</a></article>
-            <article id="netscape"><p class="field-label">003 / 1996</p><h3>JavaScript’s early bug list</h3><p>At Netscape I helped developers figure out what worked in the browser. David Flanagan thanked me for finding answers and supplying the known-bugs list in the second edition of his JavaScript guide. The bugs were part of the documentation people needed to ship.</p><a href="https://archive.org/search?query=title%3A%22JavaScript%20the%20definitive%20guide%22%20AND%20creator%3A%22Flanagan%2C%20David%22">David Flanagan, <cite>JavaScript: The Definitive Guide</cite></a></article>
-            <article><p class="field-label">004 / 2001–06</p><h3>Festivals, playlists, and home improvement</h3><p><cite>Film Threat</cite> named me as CTO at Withoutabox. I later co-founded ShareiTunes with Christian Bevacqua. By 2006 I was directing web engineering at Be Jane. The audiences were different; the work still started with what people were trying to do online.</p><a href="https://filmthreat.com/uncategorized/new-online-tool-will-revolutionize-festivals/">Withoutabox announcement</a> · <a href="https://www.ilounge.com/index.php/news/comments/shareitunescom-is-launched">ShareiTunes launch interview</a> · <a href="https://magazine.columbia.edu/article/love-beach">Columbia Magazine contributor bio</a></article>
+            <article id="amdahl"><p class="archive-date">1990</p><h3>Three miles by modem</h3><p>I bought the desktop from work during my time at Bell Labs. It went from my dorm to my apartment in Sunnyvale. I was the UUCP admin at Amdahl and I'd go home early some days and dial in. Three miles wasn't much of a commute. It was a long way at that speed.</p><div class="archive-sources"><a href="https://groups.google.com/g/comp.mail.maps/c/-izRdNGaczc#:~:text=%23C%20Rich%20Yaker">California UUCP map, Sep. 27, 1990 entry</a></div></article>
+            <article id="rockweb"><p class="archive-date">1995–97</p><h3>Before the Web Had a Playbook</h3><p>Music fans were already trading tapes and finding each other on mailing lists. RockNet and RockWeb let us give them a home on the web. One Zero tour post still reads like a list of things you could do on the site: listen to clips, browse set lists, and find other tape traders.</p><div class="archive-sources"><a href="https://archive.org/details/pc-computing-magazine-v8i5/page/n175/mode/1up">May 1995 PC/Computing</a> · <a href="https://kitchencloset.com/realstuff/ncsa/whats_new-archive/1996/whats-new-9601.html#:~:text=THE%20GILA%20MONSTERS">1996 Mosaic listing</a> · <a href="https://groups.google.com/g/rec.music.misc/c/tZZqtaxegYw">1997 Zero post</a></div></article>
+            <article id="netscape"><p class="archive-date">1996</p><h3>JavaScript's early bug list</h3><p>At Netscape I helped developers figure out what worked in the browser. David Flanagan thanked me for finding answers and supplying the known-bugs list in the second edition of his JavaScript guide. The bugs were part of the documentation people needed to ship.</p><div class="archive-sources"><a href="https://archive.org/search?query=title%3A%22JavaScript%20the%20definitive%20guide%22%20AND%20creator%3A%22Flanagan%2C%20David%22">David Flanagan, <cite>JavaScript: The Definitive Guide</cite></a></div></article>
+            <article><p class="archive-date">2001–06</p><h3>Festivals, playlists, and home improvement</h3><p><cite>Film Threat</cite> named me as CTO at Withoutabox. I later co-founded ShareiTunes with Christian Bevacqua. By 2006 I was directing web engineering at Be Jane. The audiences were different; the work still started with what people were trying to do online.</p><div class="archive-sources"><a href="https://filmthreat.com/uncategorized/new-online-tool-will-revolutionize-festivals/">Withoutabox announcement</a> · <a href="https://www.ilounge.com/index.php/news/comments/shareitunescom-is-launched">ShareiTunes launch interview</a> · <a href="https://magazine.columbia.edu/article/love-beach">Columbia Magazine contributor bio</a></div></article>
           </div>
         </div>
       </section>
@@ -1648,7 +1665,7 @@
           <p class="caption reveal">Contact</p>
           <h2 class="title-1 reveal">Let's talk.</h2>
           <p class="lede body-lg reveal">
-            I’m open to CTO, VP Engineering, Head of AI, and platform leadership roles. Remote or in Los Angeles and Ventura County.
+            I'm open to CTO, VP Engineering, Head of AI, and platform leadership roles. Remote or in Los Angeles and Ventura County.
           </p>
           <div class="hero-cta reveal">
             <a href="mailto:ryaker@yaker.org" class="btn btn-primary">ryaker@yaker.org</a>
@@ -1657,6 +1674,7 @@
             >
             <a href="https://github.com/ryaker" target="_blank" rel="noopener" class="btn btn-quiet">GitHub</a>
           </div>
+          <img class="trace-portrait" src="assets/headshot.webp" width="640" height="800" alt="Richard Yaker" loading="lazy" />
           <div class="contact-detail reveal">
             <a href="tel:+18057322129">(805) 732-2129</a>
             <span>Camarillo, CA</span>
@@ -1672,6 +1690,7 @@
     </footer>
 
     <script src="assets/handoff-demo.js" defer></script>
+    <script src="assets/career-trace.js" defer></script>
     <script>
       (() => {
         "use strict";
