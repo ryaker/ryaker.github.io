@@ -6,16 +6,16 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
-    <title>Richard Yaker — Engineering & Technology Executive</title>
+    <title>Richard Yaker | Engineering &amp; Technology Executive</title>
 <meta
   name="description"
-  content="Richard Yaker is a technology executive, founder, and hands-on engineer with 30+ years in production—from UNIX, RockWeb, and Netscape to global cloud platforms, AI agents, and MCP."
+  content="Richard Yaker is a technology executive, founder, and hands-on engineer with 30+ years in production, from UNIX, RockWeb, and Netscape to global cloud platforms, AI agents, and MCP."
 />
 
-<meta property="og:title" content="Richard Yaker — Engineering & Technology Executive" />
+<meta property="og:title" content="Richard Yaker | Engineering &amp; Technology Executive" />
 <meta
   property="og:description"
-  content="30+ years building production technology—from UNIX and the early web to JavaScript, global cloud platforms, and AI agents."
+  content="30+ years building production technology, from UNIX and the early web to JavaScript, global cloud platforms, and AI agents."
 />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ryaker.github.io/" />
@@ -1004,82 +1004,75 @@
         }
       }
     </style>
+    <link rel="stylesheet" href="assets/field-notes.css" />
   </head>
   <body>
+    <a class="skip-link" href="#work">Skip to selected work</a>
     <!-- NAV -->
     <nav class="nav" id="nav" aria-label="Primary">
       <div class="nav-inner">
         <a href="#top" class="nav-name">Richard Yaker</a>
         <ul class="nav-links">
           <li><a href="#work">Work</a></li>
+          <li><a href="#archive">Archive</a></li>
           <li><a href="#oss">Open Source</a></li>
-          <li><a href="#philosophy">Philosophy</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
 
     <main id="top">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="container hero-grid">
+      <section class="field-hero" aria-labelledby="name">
+        <div class="container field-hero-grid">
           <div>
-            <p class="hero-eyebrow reveal">
-              <span class="dot" aria-hidden="true"></span> Available for CTO · VP Engineering · Head of AI
-            </p>
-            <h1 class="display reveal">Richard Yaker</h1>
-            <p class="hero-tagline body-lg reveal">I build things that run without you watching.</p>
-            <p class="hero-body reveal">
-              Building production systems since 1990—from UNIX and the early Internet to
-              JavaScript, global cloud platforms, and AI agents. I founded RockWeb before the
-              commercial web took off, joined Netscape as employee #937, and have spent three
-              decades building technology that survives production. Today I'm co-founding
-              <a href="https://tengolife.com/" target="_blank" rel="noopener" class="inline-link">Tengo</a>
-              and BlockCopy while keeping the job search open. Until that funding closes, I'm
-              available to companies that want
-              <strong>an executive who still ships</strong>. Remote, or Los Angeles and Ventura County.
-            </p>
-            <div class="hero-cta reveal">
-              <a href="mailto:ryaker@yaker.org" class="btn btn-primary">Get in touch</a>
-              <a href="https://github.com/ryaker" target="_blank" rel="noopener" class="btn btn-quiet">GitHub</a>
-              <a href="https://linkedin.com/in/richard-yaker" target="_blank" rel="noopener" class="btn btn-quiet"
-                >LinkedIn</a
-              >
+            <p class="field-label"><span>01</span> Engineering leadership</p>
+            <h1 id="name">Richard<br />Yaker<span>.</span></h1>
+            <p class="field-deck">I build systems that hold up in production.</p>
+            <p class="field-intro">I started with UNIX in 1990. At Netscape I helped developers get their code working in a new browser; at Herbalife I built the team that kept a global commerce platform running. I’m now building <a href="https://tengolife.com/" target="_blank" rel="noopener">Tengo</a> and BlockCopy, and writing open-source tools for AI agents.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#work">See selected work</a>
+              <a class="btn btn-quiet" href="#archive">Explore the archive</a>
             </div>
           </div>
-          <div class="hero-photo reveal">
-            <picture>
-              <source srcset="assets/headshot.webp" type="image/webp" />
-              <img src="assets/headshot.jpg" width="640" height="800" alt="Richard Yaker" fetchpriority="high" />
-            </picture>
+          <div class="field-object">
+            <img src="assets/headshot.webp" width="640" height="800" alt="Richard Yaker" fetchpriority="high" />
+            <figure class="field-terminal">
+              <figcaption>01 / CALIFORNIA UUCP MAP / 1990</figcaption>
+              <pre>skinny → amdahl
+#C  Rich Yaker
+#S  AT&amp;T 3B2 300</pre>
+              <a href="https://groups.google.com/g/comp.mail.maps/c/-izRdNGaczc#:~:text=%23C%20Rich%20Yaker">See the Sep. 27 entry <span aria-hidden="true">↗︎</span></a>
+            </figure>
           </div>
         </div>
       </section>
 
-      <!-- STATS -->
-      <section class="stats">
-        <div class="container">
-          <div class="stat-grid reveal reveal-stagger">
-            <div class="stat" style="--i: 0">
-              <span class="stat-num" id="stat-total-stars" data-static="667">667</span>
-              <span class="stat-label">GitHub stars, all organic</span>
-            </div>
-            <div class="stat" style="--i: 1">
-              <span class="stat-num">40+</span>
-              <span class="stat-label">Engineers scaled, 6 countries</span>
-            </div>
-            <div class="stat" style="--i: 2">
-              <span class="stat-num">82%</span>
-              <span class="stat-label">Sev1 reduction at a $5B platform</span>
-            </div>
-            <div class="stat" style="--i: 3">
-              <span class="stat-num">99.95%</span>
-              <span class="stat-label">Uptime, 3M+ orders a month</span>
-            </div>
-            <div class="stat" style="--i: 4">
-              <span class="stat-num">30 yr</span>
-              <span class="stat-label">JavaScript, from its invention</span>
-            </div>
+      <section class="field-demo" id="demo" aria-labelledby="demo-title">
+        <div class="container demo-grid">
+          <div>
+            <p class="field-label"><span>02</span> Workbench</p>
+            <h2 id="demo-title">Pass a job to an agent</h2>
+            <p>I work with MCP servers for <a href="https://github.com/ryaker/nanobanana-mcp-server">Nano Banana</a> and GPT Image. This little replay shows how I’d split up an image job: choose the tool, hand off the work, then review the result.</p>
+            <p class="demo-note">Browser simulation. No model calls, uploads, or credits.</p>
+          </div>
+          <div class="demo-board">
+            <form id="demo-form">
+              <label for="demo-task">Pick a job</label>
+              <select id="demo-task" name="task">
+                <option value="edit">Edit a reference image</option>
+                <option value="cutout">Make a transparent PNG</option>
+                <option value="missing">Edit with no image attached</option>
+              </select>
+              <button class="btn btn-primary" id="demo-next" type="button" disabled>Run next step</button>
+              <button class="btn btn-quiet" id="demo-reset" type="button" disabled>Reset</button>
+            </form>
+            <ol id="demo-steps" class="demo-steps">
+              <li><strong>Coordinator</strong><span>Read the brief and choose a tool.</span></li>
+              <li><strong>Image worker</strong><span>Check inputs and prepare the request.</span></li>
+              <li><strong>Reviewer</strong><span>Check whether the result matches the brief.</span></li>
+            </ol>
+            <p id="demo-status" class="demo-note" role="status" aria-live="polite">Ready to replay.</p>
+            <noscript><p>Turn on JavaScript to step through the replay.</p></noscript>
           </div>
         </div>
       </section>
@@ -1088,11 +1081,10 @@
       <section class="section section-alt" id="work">
         <div class="container">
           <div class="section-header reveal">
-            <p class="caption">Selected work</p>
-            <h2 class="title-1">Built to outlast the builder.</h2>
+            <p class="field-label"><span>03</span> Selected work</p>
+            <h2 class="title-1">What I’ve built</h2>
             <p>
-              Startups, growth companies, and a $5B enterprise. The through-line is platforms that keep running after
-              I've handed them off.
+              A few things I shipped and what happened after they went live.
             </p>
           </div>
 
@@ -1104,12 +1096,9 @@
                   <h3 class="title-2">Built a global SRE organization from 4 to 40+</h3>
                   <p class="role">Senior Manager, DevOps & SRE</p>
                   <p class="desc">
-                    Scaled engineering across Los Angeles, Winston-Salem, Guadalajara, Kuala Lumpur, Krakow, and
-                    Bengaluru. Stood up five platform teams on Team Topologies: Kubernetes, Observability, Messaging,
-                    API Management, and Value Stream Delivery. The platform served 90+ markets inside a 350-person
-                    engineering org.
+                    I grew the DevOps and SRE organization from four people to more than 40 across Los Angeles, Winston-Salem, Guadalajara, Kuala Lumpur, Krakow, and Bengaluru. I used Team Topologies to give five teams clear areas to own: Kubernetes, observability, messaging, API management, and value stream delivery. The commerce platform served more than 90 markets within a 350-person engineering organization.
                   </p>
-                  <p class="result">$5B+ revenue platform · 90%+ retention over six years</p>
+                  <p class="result">$5B+ revenue platform · 90%+ retention over six years <span class="source-status">(internal figures)</span></p>
                   <div class="chips">
                     <span class="chip">Kubernetes</span><span class="chip">Splunk</span
                     ><span class="chip">Dynatrace</span> <span class="chip">Team Topologies</span
@@ -1131,9 +1120,7 @@
               <h3 class="headline">Tengo</h3>
               <p class="role">Wealth-management platform, New York</p>
               <p class="desc">
-                Software that does in minutes what a room of specialists does by hand in spreadsheets: fitting the
-                instrument that has protected fortunes for generations to each client it is built for. Building the
-                platform and the agentic automation behind it, alongside a CEO from Apple Retail and a COO from FIS.
+                I’m building the platform behind an insurance service: one place for clients, producers, and carrier partners to get a life insurance policy placed and manage it afterward. I work alongside a CEO from Apple Retail and a COO from FIS.
               </p>
               <p class="result">
                 <a href="https://tengolife.com/" target="_blank" rel="noopener" class="link-arrow">tengolife.com</a>
@@ -1147,17 +1134,12 @@
             <article class="card work-card" style="--i: 2">
               <p class="caption">2026 – Present · Co-Founder & CTO</p>
               <h3 class="headline">BlockCopy</h3>
-              <p class="role">Rebuilding a pioneering social-trading platform for the AI era.</p>
+              <p class="role">Rebuilding DittoTrade for real-time copy trading</p>
               <p class="desc">
-              BlockCopy is the modern successor to DittoTrade, the pioneering copy-trading platform originally built 
-                and operated from 2009–2015. I'm partnering with original founders Joe and Avi Fox to bring that 
-                technology, IP, and years of real-world trading experience forward as a modern, AI-native platform.
+              I’m working with original founders Joe and Avi Fox to bring forward the technology and trading experience from DittoTrade, which operated from 2009 to 2015.
               </p>
               <p class="desc">
-              Followers don't copy a lead trader's trade after the fact. 
-                They join the same block and fill at the same price in the same moment, 
-                with zero slippage, and can detach mid-fill while the block resizes around them. 
-                Equities and options first, with additional asset classes on the roadmap.
+              The design puts followers in the lead trader’s block so they share the fill price. A follower can detach mid-fill and the block resizes. We’re starting with equities and options; other asset classes are on the roadmap.
               </p>
               <p class="desc">
                 As Co-Founder & CTO, I rebuilt the platform from its original Java 
@@ -1177,11 +1159,9 @@
               <h3 class="headline">MyMoneyCoach.ai</h3>
               <p class="role">Solo build, live in the App Store</p>
               <p class="desc">
-                Full-stack AI coaching platform. LLM integration, retrieval over a vector database, semantic memory that
-                persists across sessions, and a multi-agent architecture on MCP. Designed, built, and shipped alone.
+                I designed, built, and shipped this coaching app on my own. It uses a vector database for retrieval and keeps useful context between sessions. The agents work through MCP.
               </p>
               <p class="result">Live in the App Store</p>
-              and
               <p class="result">
                 <a href="https://mymoneycoach.ai/" target="_blank" rel="noopener" class="link-arrow">mymoneycoach.ai</a>
               </p>
@@ -1196,10 +1176,9 @@
               <h3 class="headline">Gondola InsurTech</h3>
               <p class="role">AI-driven insurance strategy platform</p>
               <p class="desc">
-                Built the complete technical foundation: document extraction service, insurance comparison app, internal
-                portals, and visualization tools. AI document processing took quote analysis from hours to minutes.
+                I built the document extraction service, insurance comparison app, internal portals, and visualization tools.
               </p>
-              <p class="result">850+ GitHub contributions</p>
+              <p class="result">850+ GitHub contributions (self-reported)</p>
               <div class="chips">
                 <span class="chip">Python</span><span class="chip">Azure</span><span class="chip">AWS Textract</span
                 ><span class="chip">LLM APIs</span>
@@ -1214,10 +1193,10 @@
                 A two-sided wellness coaching platform where distributors coached members: nutrition tracking, tasks,
                 progress, groups, and social accountability. Grew the team from 4 to 25 across three time zones and
                 rewrote the stack from PHP to Ruby with native iOS and Android apps. Distributors on iChange saw better
-                retention, recruiting, and sales than those off it. The companion Weight Loss Challenge tracked 1M+
+                retention, recruiting, and sales than those off it. My project figures show the companion Weight Loss Challenge tracked 1M+
                 pounds across 12,000+ challenges and ran nine years with no dedicated team.
               </p>
-              <p class="result">+7% retention · +4% recruiting · +6% sales</p>
+              <p class="result">+7% retention · +4% recruiting · +6% sales (internal comparison)</p>
               <div class="chips">
                 <span class="chip">Ruby</span><span class="chip">MongoDB</span><span class="chip">Neo4j</span>
                 <span class="chip">iOS</span><span class="chip">Android</span><span class="chip">Heroku</span>
@@ -1229,9 +1208,7 @@
               <h3 class="headline">WithoutABox</h3>
               <p class="role">Acquired by Amazon / IMDb in 2008</p>
               <p class="desc">
-                The first online film-festival submission platform, built from scratch. 54 top festivals including
-                Sundance, 10,000 filmmakers onboarded in ten months, delivered at roughly half of an $800K budget. The
-                platform I shipped in 2002 was still running when Amazon bought the company.
+                I worked with Joe Neulight on software that let festivals choose which parts of online submissions to use. Sundance was among the festivals that adopted the platform. The system I helped ship was still running when IMDb bought the company in 2008.
               </p>
               <p class="result">Ran six years after I left</p>
               <div class="chips">
@@ -1241,15 +1218,12 @@
             </article>
             
             <article class="card work-card" style="--i: 5">
-              <p class="caption">1999 – 2000 · Director of Web & Community</p>
+              <p class="caption">1999 – 2000 · Director of Web/Community</p>
               <h3 class="headline">Stan Lee Media</h3>
               <p class="role">Building digital entertainment and fan communities with Stan Lee</p>
             
               <p class="desc">
-                Led web and community initiatives at Stan Lee Media, working with Stan Lee and
-                the team building original entertainment for an online audience during the first
-                wave of web-native media. Focused on the web experience, audience engagement,
-                and the communities forming around new characters and digital properties.
+                I worked with Stan Lee and led web and community work for the team making original entertainment for an online audience. My job was to help people find the stories and give fans a place to talk about them.
               </p>
             
               <p class="result">
@@ -1265,19 +1239,16 @@
             </article>
             
             <article class="card work-card" style="--i: 6">
-              <p class="caption">1993 – 1999 · Founder & CTO</p>
+              <p class="caption">1990s · Founder &amp; CTO</p>
               <h3 class="headline">RockWeb Interactive</h3>
               <p class="role">Music and community at the dawn of the commercial web</p>
             
               <p class="desc">
-                Started rock.net as an Internet music community in 1993, before the commercial
-                web took off, and relaunched it as RockWeb Interactive in 1994. Built official
-                web experiences for 50+ major-label artists, along with Rock the Vote's NetVote
-                campaign and the 1998 Webby Awards site and webcast.
+                I started rock.net as a music community and later ran RockWeb Interactive. We put bands online and gave listeners a place to hear clips, see show dates, and find other fans. I remember the Rock the Vote NetVote work and the 1998 Webby site and webcast as part of this chapter.
               </p>
             
               <p class="result">
-                PC Computing Top 101 Website · MSN Best Web Chat · merged with MediaCast to form The Who and How Entertainment Network
+                PC/Computing listed RockNet in its May 1995 “101 Best Net Bets.” <a href="#rockweb">See the surviving records</a>.
               </p>
             
               <div class="chips">
@@ -1296,13 +1267,10 @@
                   <p class="role">Developer Support Engineer · Contractor → Employee #937</p>
             
                   <p class="desc">
-                    Joined Netscape as a contractor in December 1995 and later became employee #937. One of the first five people
-                    to learn JavaScript from Brendan Eich. Advised CNET, HotWired, ABC, Disney, CNNfn, and CBS SportsLine on
-                    building for the web. Managed a team of eight, remote from Los Angeles, in 1997, when remote work was still
-                    called telecommuting.
+                    I joined Netscape as a contractor in December 1995 and later became employee #937. I learned JavaScript from Brendan Eich and helped developers at CNET, HotWired, ABC, Disney, CNNfn, and CBS SportsLine build for the web. In 1997 I managed eight people from Los Angeles. We called it telecommuting.
                   </p>
             
-                  <p class="result">Thirty years of continuous JavaScript, from its invention</p>
+                  <p class="result">David Flanagan credited me in <cite>JavaScript: The Definitive Guide</cite>.</p>
             
                   <div class="chips">
                     <span class="chip">JavaScript</span>
@@ -1314,7 +1282,6 @@
             
                 <div class="wide-metrics">
                   <div class="m"><b>#937</b><span>Netscape employee</span></div>
-                  <div class="m"><b>5</b><span>first to learn JavaScript</span></div>
                   <div class="m"><b>8</b><span>engineers managed</span></div>
                   <div class="m"><b>1997</b><span>working remote</span></div>
                 </div>
@@ -1328,8 +1295,9 @@
       <section class="section" id="oss">
         <div class="container">
           <div class="section-header reveal">
-            <p class="caption">Open source</p>
-            <h2 class="title-1">Shipped in public.</h2>
+            <p class="field-label">Project index</p>
+            <h2 class="title-1">Open source</h2>
+            <p class="field-total"><span id="stat-total-stars" data-static="667">667</span> total GitHub stars</p>
             <p>
               I don't just architect AI systems. I publish them and watch communities form around them. None of these
               were promoted.
@@ -1550,48 +1518,28 @@
         </div>
       </section>
 
-      <!-- PHILOSOPHY -->
       <section class="section section-alt" id="philosophy">
         <div class="container">
-          <div class="philosophy-grid">
-            <div class="reveal">
-              <p class="caption">How I lead</p>
-              <blockquote class="quote">
-                “Most of what gets called AI engineering right now is people wiring up demos. I build the harness. The
-                deterministic part. The part that has to keep working when nobody's watching.”
-              </blockquote>
-              <p class="quote-attr">On what separates production AI from prototype AI</p>
-            </div>
-            <div class="principles reveal reveal-stagger">
-              <div class="principle" style="--i: 0">
-                <h3 class="headline">Build for the successor, not the sprint</h3>
-                <p>
-                  WithoutABox ran six years after I left. The Weight Loss Challenge ran nine with no team. I optimize
-                  for longevity, not demos.
-                </p>
-              </div>
-              <div class="principle" style="--i: 1">
-                <h3 class="headline">Developer joy drives adoption</h3>
-                <p>
-                  Learned at Netscape in 1995. The tools change. Making engineers feel capable and creative is what
-                  drives adoption, and that never changes.
-                </p>
-              </div>
-              <div class="principle" style="--i: 2">
-                <h3 class="headline">Psychological safety is a technical investment</h3>
-                <p>
-                  Teams that can say “I don't know” ship faster than teams that can't. Ninety percent retention over six
-                  years wasn't an accident.
-                </p>
-              </div>
-              <div class="principle" style="--i: 3">
-                <h3 class="headline">Be the calm in the room</h3>
-                <p>
-                  Twenty years of daily Vedic meditation. When a Sev1 hits at 2am, the executive who stays grounded
-                  makes better decisions than the one in fight-or-flight.
-                </p>
-              </div>
-            </div>
+          <p class="field-label"><span>04</span> Working notes</p>
+          <h2 class="title-1">How I’ve led teams</h2>
+          <div class="field-notes">
+            <article><h3>Give teams something they can own</h3><p>At Herbalife I split platform work across five teams. Each had an area to own, including observability and Kubernetes. That gave the rest of engineering a named team to work with when something needed to change.</p></article>
+            <article><h3>Let a small team ship the whole thing</h3><p>On iChange, my team owned the work across coaching features, a PHP-to-Ruby rewrite, and native iOS and Android apps. That meant we could carry a change through from the server to the phone.</p></article>
+            <article><h3>Let customers adopt one piece at a time</h3><p>Joe Neulight and I designed Withoutabox so a festival could use as much of the submission system as it needed. Organizers didn’t have to replace their whole process to start taking entries online.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section field-archive" id="archive">
+        <div class="container">
+          <p class="field-label"><span>05</span> Field notes / 1990 to now</p>
+          <h2 class="title-1">Career archive</h2>
+          <p class="archive-intro">I remember how these projects started. Here’s what’s still on the record.</p>
+          <div class="archive-list">
+            <article id="amdahl"><p class="field-label">001 / 1990</p><h3>Three miles by modem</h3><p>I bought a desktop computer from work while I was at Bell Labs. It sat in my Columbia dorm and then in my Sunnyvale apartment, about three miles from Amdahl. I was responsible for porting UUCP and became its administrator. Some afternoons I went home and used the thing myself. It was slow.</p><a href="https://groups.google.com/g/comp.mail.maps/c/-izRdNGaczc#:~:text=%23C%20Rich%20Yaker">California UUCP map, Sep. 27, 1990 entry</a></article>
+            <article id="rockweb"><p class="field-label">002 / 1995–97</p><h3>Before the Web Had a Playbook</h3><p>Music fans were already trading tapes and finding each other on mailing lists. RockNet and RockWeb let us give them a home on the web. One Zero tour post still reads like a list of things you could do on the site: listen to clips, browse set lists, and find other tape traders.</p><a href="https://archive.org/details/pc-computing-magazine-v8i5/page/n175/mode/1up">May 1995 PC/Computing</a> · <a href="https://kitchencloset.com/realstuff/ncsa/whats_new-archive/1996/whats-new-9601.html#:~:text=THE%20GILA%20MONSTERS">1996 Mosaic listing</a> · <a href="https://groups.google.com/g/rec.music.misc/c/tZZqtaxegYw">1997 Zero post</a></article>
+            <article id="netscape"><p class="field-label">003 / 1996</p><h3>JavaScript’s early bug list</h3><p>At Netscape I helped developers figure out what worked in the browser. David Flanagan thanked me for finding answers and supplying the known-bugs list in the second edition of his JavaScript guide. The bugs were part of the documentation people needed to ship.</p><a href="https://archive.org/search?query=title%3A%22JavaScript%20the%20definitive%20guide%22%20AND%20creator%3A%22Flanagan%2C%20David%22">David Flanagan, <cite>JavaScript: The Definitive Guide</cite></a></article>
+            <article><p class="field-label">004 / 2001–06</p><h3>Festivals, playlists, and home improvement</h3><p><cite>Film Threat</cite> named me as CTO at Withoutabox. I later co-founded ShareiTunes with Christian Bevacqua. By 2006 I was directing web engineering at Be Jane. The audiences were different; the work still started with what people were trying to do online.</p><a href="https://filmthreat.com/uncategorized/new-online-tool-will-revolutionize-festivals/">Withoutabox announcement</a> · <a href="https://www.ilounge.com/index.php/news/comments/shareitunescom-is-launched">ShareiTunes launch interview</a> · <a href="https://magazine.columbia.edu/article/love-beach">Columbia Magazine contributor bio</a></article>
           </div>
         </div>
       </section>
@@ -1601,14 +1549,14 @@
         <div class="container">
           <div class="section-header reveal">
             <p class="caption">Career arc</p>
-            <h2 class="title-1">Three decades of building what's next.</h2>
+            <h2 class="title-1">Career timeline</h2>
           </div>
           <div class="timeline reveal reveal-stagger">
             <div class="tl" style="--i: 0">
               <span class="tl-year">2026</span>
               <div>
                 <p class="tl-role">Co-Founder & CTO, Tengo</p>
-                <p class="tl-co">Wealth-management platform · with a CEO from Apple Retail and a COO from FIS</p>
+                <p class="tl-co">Life insurance services platform · with a CEO from Apple Retail and a COO from FIS</p>
               </div>
             </div>
             <div class="tl" style="--i: 1">
@@ -1629,7 +1577,7 @@
               <span class="tl-year">2023</span>
               <div>
                 <p class="tl-role">Fractional CTO, Gondola InsurTech</p>
-                <p class="tl-co">AI document processing · 850+ GitHub contributions</p>
+                <p class="tl-co">AI document processing · 850+ GitHub contributions (self-reported)</p>
               </div>
             </div>
             <div class="tl" style="--i: 2">
@@ -1663,7 +1611,7 @@
             <div class="tl" style="--i: 5">
               <span class="tl-year">1999</span>
               <div>
-                <p class="tl-role">Director of Web & Community, Stan Lee Media</p>
+                <p class="tl-role">Director of Web/Community, Stan Lee Media</p>
                 <p class="tl-co">Digital entertainment and online communities · worked directly with Stan Lee</p>
               </div>
             </div>
@@ -1671,7 +1619,7 @@
               <span class="tl-year">1993</span>
               <div>
                 <p class="tl-role">Founder & CTO, RockWeb Interactive</p>
-                <p class="tl-co">rock.net · early Internet music community · 50+ major-label artists</p>
+                <p class="tl-co">RockNet and RockWeb · early Internet music communities</p>
               </div>
             </div>
             
@@ -1679,7 +1627,7 @@
               <span class="tl-year">1995</span>
               <div>
                 <p class="tl-role">Developer Support Engineer, Netscape</p>
-                <p class="tl-co">Joined Dec 1995 · employee #937 · learned JavaScript from Brendan Eich</p>
+                <p class="tl-co">Joined Dec. 1995 · employee #937 · JavaScript developer support</p>
               </div>
             </div>
             
@@ -1687,7 +1635,7 @@
               <span class="tl-year">1990</span>
               <div>
                 <p class="tl-role">Software Engineer, Amdahl Corporation</p>
-                <p class="tl-co">UNIX kernel development · ported System V R4 to IBM mainframes</p>
+                <p class="tl-co">UNIX development · UUCP porting and administration</p>
               </div>
             </div>
           </div>
@@ -1697,11 +1645,10 @@
       <!-- CONTACT -->
       <section class="contact" id="contact">
         <div class="container">
-          <p class="caption reveal">Available for senior roles</p>
+          <p class="caption reveal">Contact</p>
           <h2 class="title-1 reveal">Let's talk.</h2>
           <p class="lede body-lg reveal">
-            CTO, VP Engineering, Head of AI or Platform. Remote, or Los Angeles and Ventura County. If you're building
-            something that has to actually work in production, I know how to do that.
+            I’m open to CTO, VP Engineering, Head of AI, and platform leadership roles. Remote or in Los Angeles and Ventura County.
           </p>
           <div class="hero-cta reveal">
             <a href="mailto:ryaker@yaker.org" class="btn btn-primary">ryaker@yaker.org</a>
@@ -1721,9 +1668,10 @@
 
     <footer class="container">
       <span>© <span id="year"></span> Richard Yaker</span>
-      <span>Set in the system font. Adapts to light, dark, reduced motion, and reduced transparency.</span>
+      <span>Hand-built on GitHub Pages.</span>
     </footer>
 
+    <script src="assets/handoff-demo.js" defer></script>
     <script>
       (() => {
         "use strict";
