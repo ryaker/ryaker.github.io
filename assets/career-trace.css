@@ -79,3 +79,7 @@ nav .nav-name{font-weight:700;letter-spacing:-.02em}
 }
 @media(prefers-reduced-motion:reduce){.trace-pulse .trace-reading{animation:none}}
 @media(min-width:721px){.trace-board{height:206px}.trace-stop span{left:30px}.trace-stops li:last-child span{left:auto;right:31px}}
+.trace-identity{display:flex;align-items:center;gap:clamp(.55rem,1.65vw,1.45rem);margin-bottom:clamp(.45rem,1.5vw,1.25rem)}
+.trace-identity h1{margin:0;font-size:clamp(2.05rem,7vw,6.5rem)}
+.trace-identity .trace-portrait{flex:none;display:block;inline-size:clamp(42px,5.8vw,82px);block-size:clamp(42px,5.8vw,82px);margin:0;border:1px solid var(--separator)}
+@media(max-width:720px){.trace-identity h1{font-size:clamp(2rem,10vw,3.55rem)}}

@@ -23,3 +23,6 @@ The following are visible internal or self-reported figures, not independently a
 - Put Write as Rich first for voice and used the human-voice copywriting checklist for concrete details and sentence rhythm. Both were read from Rich's Mac. The source for the iChange stack is Rich's own résumé; the 2001 Withoutabox release documents the reusable form and joint design.
 - Design references: [Internet Artifacts](https://neal.fun/internet-artifacts/) for putting a source object next to a brief explanation; [Bartosz Ciechanowski's interactive essays](https://ciechanow.ski/) for an input that changes the explanation; [Erik Norris's EN-OS colophon](https://eriknorris.com/colophon/en-os/) for treating an engineering portfolio as evidence. No layouts or code were copied.
 - Applied the installed frontend-design guidance and Impeccable's published critique criteria as review references. No third-party design package installed in this repo. The old cream/serif treatment, decorative section numbers, and repeated archive cards were the main visual defaults to remove.
+
+## Approved release adjustment
+Restored the existing profile photo next to Rich's name at his request. The career diagram is still the primary visual. Rich approved merging this version to GitHub Pages.
