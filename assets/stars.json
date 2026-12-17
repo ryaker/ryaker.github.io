@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T07:11:38.984Z",
+  "generated": "2026-12-17T14:17:24.443Z",
   "user": "ryaker",
-  "total": 754,
+  "total": 753,
   "repos": {
     "ACphotos": {
       "stars": 1,
@@ -895,7 +895,7 @@
     },
     "appstore-connect-mcp": {
       "stars": 67,
-      "forks": 13,
+      "forks": 14,
       "weeks": [
         [
           1779580800,
@@ -1674,7 +1674,7 @@
       "forks": 0
     },
     "outlook-mcp": {
-      "stars": 469,
+      "stars": 468,
       "forks": 168,
       "weeks": [
         [
@@ -1771,7 +1771,7 @@
         ],
         [
           1793491200,
-          2
+          1
         ],
         [
           1794096000,
